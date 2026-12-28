@@ -1017,125 +1017,109 @@ wer/14124480
 
 19. 《Manage your Google AI plan from Gemini Apps》Gemini 帮助，现行版
 
-— https://support.google.com/gemini/answer/14517446媒体与社区来源
+— https://support.google.com/gemini/answer/14517446
 
-1. Forbes 等多家媒体 2025-02-24 起报道：Google 发言人确认将逐步以二维码替代短信验证手机号（如 Read Write 2025-02 汇总 https://readwrite.com/g oogle-opting-for-qr-codes-instead-of-sms-codes-for-gmail-authenticatio n/ ；XDA Developers 2025-02-24 https://www.xda-developers.com/gmai l-getting-rid-of-sms-security-codes-to-protect-your-security/ ）
+补充来源（Google 官方社区）
 
-2. 谷邮号铺《Gmail 邮箱登录教程：账号密码与 2FA 验证码使用步骤》发布2026-10-11、更新 2026-10-16 — https://www.guyouhao.com/guides/gm ail-login-2fa-tutorial.html （同类商家的交付格式与首登流程参照）
+20. Google 官方帮助社区帖（志愿者口径）2025-03、2025-06 各一则—  http s://support.google.com/accounts/thread/330660999 ；https://support.g oogle.com/accounts/thread/442840130 （恢复重试节奏、安全型停用的经验说明）
 
-3. grenade.tw《Google Authenticator 教學 2026》更新约 2026-10-01 — http s://grenade.tw/blog/google-authenticator-2fa/ （验证器转移/同步用法）
-
-4. PCWorld《Is a hacker logged into your Google account?》2026-01-23 — https://www.pcworld.com/article/2647663/is-a-hacker-logged-into-your -google-account-heres-how-to-find-out.html （设备审查路径参照）
-
-5. Google 官方帮助社区帖（志愿者口径）2025-03、2025-06 各一则—  http s://support.google.com/accounts/thread/330660999 ；https://support.g oogle.com/accounts/thread/442840130 （恢复重试节奏、安全型停用的经验说明）
-
-6. Medium 账号维护思路整理（开发者社区）更新约 2026-10-16 — https://m edium.com/@zhifa2822 （「正常使用即是最好的维护」一节的社区口径来源）
-
-7. 蘑菇号论坛《谷歌邮箱购买后如何安全修改密码并顺利登录？》2026-10-23
-
-— https://bbs.houniaohao.com/post/3273.html （第七章「动手前四道检查」的依据：改密前先确认账号可正常登录、用稳定网络、备好辅助验证方式、用常用浏览器；该文所列「改密后无法登录」的首因，正是改密触发验证、而辅助信息还不是自己的）
-
-8. 蘑菇号论坛《谷歌账号购买后修改绑定手机和邮箱的完整操作指南》2026-10-23 — https://bbs.houniaohao.com/post/3166.html （第七章步骤顺序
-
-的前半段依据：接手先登出陌生设备，其次处理恢复邮箱/电话，再到两步验证并保存备份代码，之后留 48 小时冷静期；本指南把改密码放到最后一步，依据是官方《避免被锁在账号外》（附录 A 第 2 条）与「改密会全端登出、可能触发额外验证」的机制—先把恢复信息换成自己的，改密时才不怕被锁在门外）
-
-9. 《Automatically forward Gmail messages to another account（自动转发
+21. 《Automatically forward Gmail messages to another account（自动转发
 
 Gmail 邮件到另一个账号）》Gmail 帮助，现行版，检索日 2026-10-24 — htt ps://support.google.com/mail/answer/10957 （转发开关位置：设置 → 查看所有设置 → 转发和 POP/IMAP；关闭用「停用转发」并保存；新增转发地址须先验证）
 
-10. 《Create rules to filter your emails（创建过滤规则）》Gmail 帮助，现行版，检索日 2026-10-24 — https://support.google.com/mail/answer/6579（过滤器位置：设置 → 查看所有设置 → 过滤器和屏蔽的地址；可逐条编辑/删除；删除只对新邮件生效）
+22. 《Create rules to filter your emails（创建过滤规则）》Gmail 帮助，现行版，检索日 2026-10-24 — https://support.google.com/mail/answer/6579（过滤器位置：设置 → 查看所有设置 → 过滤器和屏蔽的地址；可逐条编辑/删除；删除只对新邮件生效）
 
-11. 《Delegate and collaborate on email（委托他人处理邮件）》Gmail 帮助，现行版，检索日 2026-10-24 — https://support.google.com/mail/answer/138350 （委托位置：设置 → 查看所有设置 → 账号和导入 → 授予他人访问权限；委托人可读、发、删邮件，不能改密码、不能聊天）
+23. 《Delegate and collaborate on email（委托他人处理邮件）》Gmail 帮助，现行版，检索日 2026-10-24 — https://support.google.com/mail/answer/138350 （委托位置：设置 → 查看所有设置 → 账号和导入 → 授予他人访问权限；委托人可读、发、删邮件，不能改密码、不能聊天）
 
-12. 《Changes to Gemini model access and limits（Gemini 模型档位变化）》Gemini 帮助，现行版，核对日 2026-10-26 — https://support.google.com/gemini/answer/17004136 （2026 年 10 月起模型档位变化：无订阅 10 月 9日起生效、AI Plus 生效时间以 Google 发给订阅者的邮件为准；生效后无订阅为 Auto、AI Plus 保留 Flash-Lite 与 Flash、AI Pro / AI Ultra 三档全保留；无订阅关闭智能选模型时全部走 Flash-Lite）
+24. 《Changes to Gemini model access and limits（Gemini 模型档位变化）》Gemini 帮助，现行版，核对日 2026-10-26 — https://support.google.com/gemini/answer/17004136 （2026 年 10 月起模型档位变化：无订阅 10 月 9日起生效、AI Plus 生效时间以 Google 发给订阅者的邮件为准；生效后无订阅为 Auto、AI Plus 保留 Flash-Lite 与 Flash、AI Pro / AI Ultra 三档全保留；无订阅关闭智能选模型时全部走 Flash-Lite）
 
-13. 《About the transition from Gems to skills（Gems 转 Skills 说明）》Gemini 帮助，现行版，核对日 2026-11-16 — https://support.google.com/gemini/answer/18560919 （个人账号年满 18 岁：2026 年 11 月 17 日起
+25. 《About the transition from Gems to skills（Gems 转 Skills 说明）》Gemini 帮助，现行版，核对日 2026-11-16 — https://support.google.com/gemini/answer/18560919 （个人账号年满 18 岁：2026 年 11 月 17 日起
 
 Gems 只读并转为 Skills，12 月 17 日起从 Gemini 应用里移除；工作、学校账号 2027 年，商业/企业/非营利 3 月、教育 6 月；Skills 以 	/	 调用、可叠加、可自动使用；移除 Gems 时会自动把 Gems 重建为 Skills；Gems 里文件 12 月 17 日前可下载）
 
-14. 《Use Gems in Gemini Apps》Gemini 帮助，现行版，核对日 2026-10-26
+26. 《Use Gems in Gemini Apps》Gemini 帮助，现行版，核对日 2026-10-26
 
 — https://support.google.com/gemini/answer/15146780 （个人账号Gems 将于 2026 年 11 月取消并自动转为 Skills）
 
-15. 《Manage phone number verification on your device（管理设备上的电话
+27. 《Manage phone number verification on your device（管理设备上的电话
 
 号码验证）》Android 帮助，现行版，核对日 2026-10-27 — https://suppor t.google.com/android/answer/7521240 （电话号码验证默认开启；验证后的号码会加到设备上所有已登录的 Google 账号，包括以后登录的账号和以后换的号码；只能在设备设置里管理；关闭路径：设置 → Google → 全部服务 → 隐私与安全 → 电话号码验证；逐账号删号码的路径：Google 账号 →个人信息 → 联系信息 → 电话）
 
-16. 《Privacy Policy（隐私政策）》Google 隐私政策现行页，核对日 2026-10-28 — https://policies.google.com/privacy （个性化服务一节：可选择允许Search、Gemini App 等服务访问 Google 相册、Gmail、Drive 等内容以提供更个性化的体验，Search 可能用你允许它访问的数据来个性化内容，包括广告；不基于 Drive、Gmail、Google 相册里的内容推个性化广告，除非你选择把这些服务的数据提供给支持个性化广告的其他 Google 服务；不会把能认出你身份的信息直接给广告商）
+28. 《Privacy Policy（隐私政策）》Google 隐私政策现行页，核对日 2026-10-28 — https://policies.google.com/privacy （个性化服务一节：可选择允许Search、Gemini App 等服务访问 Google 相册、Gmail、Drive 等内容以提供更个性化的体验，Search 可能用你允许它访问的数据来个性化内容，包括广告；不基于 Drive、Gmail、Google 相册里的内容推个性化广告，除非你选择把这些服务的数据提供给支持个性化广告的其他 Google 服务；不会把能认出你身份的信息直接给广告商）
 
-17. 《Connect your Google apps to personalize your Gemini experience（连
+29. 《Connect your Google apps to personalize your Gemini experience（连
 
 接 Google 应用以个性化 Gemini 体验）》Gemini 帮助，现行版，核对日2026-10-28 — https://support.google.com/gemini/answer/16598406（Personal Intelligence 陆续放开、不一定已有；需年满 18 岁、个人账号；已连接的应用可在 Connected Apps 设置里随时更改；单次对话可在输入框工具里关掉 Personal Intelligence）
 
-18. 《Personal Intelligence: How AI Mode in Search personalizes responses
+30. 《Personal Intelligence: How AI Mode in Search personalizes responses
 
 for you》Google Search 帮助，现行版，核对日 2026-10-28 — https://sup port.google.com/websearch/answer/17212611 （连接 Workspace 应用与Google 相册可进一步增强 Personal Intelligence，可随时连接或断开；同意后全部 Search 服务均可访问 Workspace 与 Google 相册；该帮助页注明Search 设置正在更新，实际显示可能与文中描述不完全一致）
 
-19. 《Chrome enhanced autofill now pulls data from Gmail》Google 官方博
+31. 《Chrome enhanced autofill now pulls data from Gmail》Google 官方博
 
 客，2026-10-28 — https://blog.google/products-and-platforms/product s/chrome/enhanced-autofill-gmail/ （Chrome 增强自动填充可直接建议从Gmail 里找来的信息，如订单号、物流单号、航班预订；前提是在 Gemini in Chrome 里开启 Personal Intelligence；目前仅美国地区开始推，覆盖桌面版、Android 与 iOS 的 Gemini in Chrome 用户；敏感数据已加密，可在Chrome 设置里管理或关闭增强自动填充；核对日 2026-10-29）
 
-20. 《Edit and preview documents directly in Gemini》Google 官方博客，2026-10-29 — https://blog.google/innovation-and-ai/products/gemini-a pp/edit-files-directly/ （Gemini App 对话里直接生成、预览和编辑文件：文档、PDF、演示文稿、表格、代码等；可全屏直接改字、高亮一段让Gemini 改写文字或改图片、追问问题；可上传手写笔记照片生成 PDF 学习指南再编辑；PDF 预览和编辑网页版与手机 App 均可，其他格式目前只有网页版能编辑；面向所有用户、Gemini App 支持的语言和地区都可用；核对日2026-10-30）
+32. 《Edit and preview documents directly in Gemini》Google 官方博客，2026-10-29 — https://blog.google/innovation-and-ai/products/gemini-a pp/edit-files-directly/ （Gemini App 对话里直接生成、预览和编辑文件：文档、PDF、演示文稿、表格、代码等；可全屏直接改字、高亮一段让Gemini 改写文字或改图片、追问问题；可上传手写笔记照片生成 PDF 学习指南再编辑；PDF 预览和编辑网页版与手机 App 均可，其他格式目前只有网页版能编辑；面向所有用户、Gemini App 支持的语言和地区都可用；核对日2026-10-30）
 
-21. 《Create and use an avatar in Gemini Apps》Gemini 帮助，现行版，核对
+33. 《Create and use an avatar in Gemini Apps》Gemini 帮助，现行版，核对
 
 日 2026-11-01 — https://support.google.com/gemini/answer/16984474（录脸+录声创建个人头像，用于 Nano Banana 图片与 Gemini Omni 视频生成；可分享给其他 Google 用户，对方可接受或拒绝；随时可收回权限或删除头像，收回后对方不能再生成新的、以前生成的内容不删；需年满 18岁、个人 Google 账号、目前仅英文；英国、欧洲经济区、瑞士暂不可用；
 
 用头像生成视频需要 Google AI 计划；入口：gemini.google.com → 左下角设置 → Personal avatar）
 
-22. 《Turn sketches into apps with Gemini》Google 官方博客，2026-11-05
+34. 《Turn sketches into apps with Gemini》Google 官方博客，2026-11-05
 
-— https://blog.google/innovation-and-ai/products/gemini-app/turn-dra wings-into-apps-gemini/ （拍手绘草图照片上传 → 选 Canvas 工具问“Can you code this app?” → 预览窗口试用、对话里实时改颜色字体功能；核对日 2026-11-06。Canvas 本身 2025 年 3 月推出、2025 年 5 月升级到 Gemini 2.5 模型后能按文字描述做应用，该背景经 unite.ai、blockchain.news 2026-11-05 报道交叉核对：https://www.unite.ai/google -demonstrates-sketch-based-app-prototyping-in-gemini-canvas/ 、http s://blockchain.news/news/google-gemini-sketch-to-app-canvas ）
+— https://blog.google/innovation-and-ai/products/gemini-app/turn-dra wings-into-apps-gemini/ （拍手绘草图照片上传 → 选 Canvas 工具问“Can you code this app?” → 预览窗口试用、对话里实时改颜色字体功能；核对日 2026-11-06。Canvas 本身 2025 年 3 月推出、2025 年 5 月升级到 Gemini 2.5 模型后能按文字描述做应用 ）
 
-23. 《Canvas safety and security in Gemini Apps》Gemini 帮助，现行版，核对日 2026-11-06 — https://support.google.com/gemini/answer/1641913 4 （需要长期保存数据的应用，Gemini 自动建 Firestore 数据库实例，也可换自己的存储方案；多用户共享数据的应用数据在公开数据库，拿到公开链接的人能查看和编辑；不共享数据的应用数据在私人数据库，只有使用者本人能看改；Canvas 应用经公开链接分享，分享前检查应用信息，别在应用里放敏感或私人信息）
+35. 《Canvas safety and security in Gemini Apps》Gemini 帮助，现行版，核对日 2026-11-06 — https://support.google.com/gemini/answer/1641913 4 （需要长期保存数据的应用，Gemini 自动建 Firestore 数据库实例，也可换自己的存储方案；多用户共享数据的应用数据在公开数据库，拿到公开链接的人能查看和编辑；不共享数据的应用数据在私人数据库，只有使用者本人能看改；Canvas 应用经公开链接分享，分享前检查应用信息，别在应用里放敏感或私人信息）
 
-24. 《Gemini 4 Carbon is now available》Google Deep Mind 官方博客，2026-11-10 — https://deepmind.google/blog/gemini-4-carbon-is-now-availab le/ （Carbon 为 Google 目前最强模型，适合复杂多步编码、调试与科研类任务；两周前仅向网络安全专家（Fairwind 计划）开放，11 月 10 日起向开发者、企业、科学家与消费者开放；正向全体 Google AI Ultra 订阅者推送，可在 Gemini App、AI Mode in Search、Google Antigravity 里用，日常用户入口为 Gemini App 与 AI Mode（须为 Ultra 订阅者）；核对日 2026-11-11）
+36. 《Gemini 4 Carbon is now available》Google Deep Mind 官方博客，2026-11-10 — https://deepmind.google/blog/gemini-4-carbon-is-now-availab le/ （Carbon 为 Google 目前最强模型，适合复杂多步编码、调试与科研类任务；两周前仅向网络安全专家（Fairwind 计划）开放，11 月 10 日起向开发者、企业、科学家与消费者开放；正向全体 Google AI Ultra 订阅者推送，可在 Gemini App、AI Mode in Search、Google Antigravity 里用，日常用户入口为 Gemini App 与 AI Mode（须为 Ultra 订阅者）；核对日 2026-11-11）
 
-25. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-12 — ht tps://support.google.com/gemini/answer/18648722 （Argon：顶级智
+37. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-12 — ht tps://support.google.com/gemini/answer/18648722 （Argon：顶级智
 
-能、动态深度推理、复杂工作流最高性能；对话栏模型表：免费 Auto 或Flash-Lite，Plus 为 Flash-Lite、Flash、Pro，Pro 与 Ultra 为 Flash-Lite、Flash、Pro、Argon；高档位模型带锁需符合条件的订阅升级；2026 年 10月 13 日上线、Pro 与 Ultra 可在 Gemini App 内用，交叉核对：https://aito olanalysis.com/gemini-4-argon-free/ ，2026-10-13/14 读官方页 + 自家Plus 账号实测截图，Plus 账号模型菜单里 Argon 带锁）
+能、动态深度推理、复杂工作流最高性能；对话栏模型表：免费 Auto 或Flash-Lite，Plus 为 Flash-Lite、Flash、Pro，Pro 与 Ultra 为 Flash-Lite、Flash、Pro、Argon；高档位模型带锁需符合条件的订阅升级；2026 年 10月 13 日上线、Pro 与 Ultra 可在 Gemini App 内用 ，2026-10-13/14 读官方页 + 自家Plus 账号实测截图，Plus 账号模型菜单里 Argon 带锁）
 
-26. 《Introducing Gemini 4 Hydrogen》Google 官方博客，2026-11-12 — http s://blog.google/intl/en-in/products/introducing-gemini-4-hydrogen/（Hydrogen 为快模型：日常编码与多步任务讲求速度与效率，最难的深层长程推理仍由 Carbon 与 Argon 负责；从 Gemini 3.8 Flash 升级而来；当日起全球推送：Gemini App、Google Search、Gemini API、AI Studio、Antigravity（付费 Pro 与 Ultra）、Sheets（Pro 与 Ultra 起）；核对日 2026-11-13）
+38. 《Introducing Gemini 4 Hydrogen》Google 官方博客，2026-11-12 — http s://blog.google/intl/en-in/products/introducing-gemini-4-hydrogen/（Hydrogen 为快模型：日常编码与多步任务讲求速度与效率，最难的深层长程推理仍由 Carbon 与 Argon 负责；从 Gemini 3.8 Flash 升级而来；当日起全球推送：Gemini App、Google Search、Gemini API、AI Studio、Antigravity（付费 Pro 与 Ultra）、Sheets（Pro 与 Ultra 起）；核对日 2026-11-13）
 
-27. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-13 复核
+39. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-13 复核
 
 — https://support.google.com/gemini/answer/18648722 （模型总览新增Gemini 4 Hydrogen：高速度、够用的模型，兼顾性能与响应；对话栏模型表：免费 Auto 或 Flash-Lite，Plus 为 Flash-Lite、Hydrogen、Pro，Pro 为Flash-Lite、Hydrogen、Pro、Argon，Ultra 为 Flash-Lite、Hydrogen、Argon、Carbon；无订阅开自动选模型时，需要推理的提示可能走Hydrogen，关掉则全部走 Flash-Lite；与第 31 条档位变化页口径未统一
 
 —该页 2026-11-13 复核仍为 Flash-Lite、Flash，Plus 无 Pro）
 
-28. 《Gemini finance insights with Google Wallet integration》Google 官方博客，2026-11-13 — https://blog.google/innovation-and-ai/products/gemi ni-app/google-wallet-gemini-app/ （美国 Gemini App 用户可在 Personal Intelligence 设置 → Connected Apps 里连 Google Wallet，按消费习惯问个人理财、预算问题，对话里 @Google Wallet 提问；可经 Plaid 连银行卡、信用卡账户看更深的分析；只读：Gemini 只能读账户信息，不能动钱、不能管
+40. 《Gemini finance insights with Google Wallet integration》Google 官方博客，2026-11-13 — https://blog.google/innovation-and-ai/products/gemi ni-app/google-wallet-gemini-app/ （美国 Gemini App 用户可在 Personal Intelligence 设置 → Connected Apps 里连 Google Wallet，按消费习惯问个人理财、预算问题，对话里 @Google Wallet 提问；可经 Plaid 连银行卡、信用卡账户看更深的分析；只读：Gemini 只能读账户信息，不能动钱、不能管
 
 钱、不能投资；自愿开通、随时断开；网页与 Android、iOS 正在推送；核对日 2026-11-14）
 
-29. 《Connect your Google apps to personalize your Gemini experience》
+41. 《Connect your Google apps to personalize your Gemini experience》
 
 Gemini 帮助，现行版，核对日 2026-11-14 复核—  https://support.google. com/gemini/answer/16598406 （Personal Intelligence 已连接应用新增Google Wallet，仅限美国；含支付方式、收据、Wallet 里保存的 Google 服务数据及经 Plaid 等服务连入的金融账户信息；需年满 18 岁、个人账号、开启 Keep Activity；已连接的应用可随时在 Connected Apps 设置里更改；人工审核相关说法未在帮助页正文核实到，不写）
 
-30. 《About personalization with Connected Apps》Gemini 帮助，现行版，核对日 2026-11-16 — https://support.google.com/gemini/answer/16836 988 （本页说三点：①Connected Apps 数据用途—个性化体验、帮你做事、用于训练生成式 AI 模型在内的改进服务；②人工审阅只涉及“部分”数据—“a subset of Connected Apps data processed by Gemini is reviewed by human reviewers”，审阅范围含 Wallet 的对话、摘要、摘录和推断，不等于所有金融数据都会被人工看；训练不直接拿 Wallet 原数据，而是拿摘要、摘录和推断（Keep Activity 开着时）；③Wallet 数据含支付方式、Wallet 里保存的 Google 服务数据、经 Plaid 等服务关联的金融账户信息。人工审阅的具体规则按《Gemini Apps 隐私声明》走，见《Gemini Apps Privacy Hub》条）
+42. 《About personalization with Connected Apps》Gemini 帮助，现行版，核对日 2026-11-16 — https://support.google.com/gemini/answer/16836 988 （本页说三点：①Connected Apps 数据用途—个性化体验、帮你做事、用于训练生成式 AI 模型在内的改进服务；②人工审阅只涉及“部分”数据—“a subset of Connected Apps data processed by Gemini is reviewed by human reviewers”，审阅范围含 Wallet 的对话、摘要、摘录和推断，不等于所有金融数据都会被人工看；训练不直接拿 Wallet 原数据，而是拿摘要、摘录和推断（Keep Activity 开着时）；③Wallet 数据含支付方式、Wallet 里保存的 Google 服务数据、经 Plaid 等服务关联的金融账户信息。人工审阅的具体规则按《Gemini Apps 隐私声明》走，见《Gemini Apps Privacy Hub》条）
 
-31. 《Gemini Apps Privacy Hub》Gemini 帮助，现行版，核对日 2026-11-16
+43. 《Gemini Apps Privacy Hub》Gemini 帮助，现行版，核对日 2026-11-16
 
 — https://support.google.com/gemini/answer/13594961 （《Gemini Apps 隐私声明》正文本身：人工审阅者含经培训的服务商审阅员，会审阅“部分”收集的数据，请勿输入不想让审阅员看到的机密信息；数据用途延及生成式 AI 模型；被人工审阅的对话删除活动后仍保留至多三年。本页关于Wallet 只写一句—用 Wallet 等其他 Google 服务时按各自政策处理活动，
 
 Wallet 数据清单不在本页，在《About personalization with Connected Apps》条）
 
-32. 《Introducing Gemini 4 Neon》Google 官方博客，2026-11-18 — https://blog.google/innovation-and-ai/models-and-research/gemini-models/int roducing-gemini-4-neon/ （Neon 定位：复杂编码、分析推理与生产级工作，兼顾深度与效率；Carbon 管最难、最长线的项目，Hydrogen 管日常快活，Neon 在中间；2026 年 11 月 18 日起推送：Gemini API（AI Studio 付费档）、Antigravity（付费 Pro/Ultra）、Gemini for business、Gemini App模型下拉菜单（Pro 与 Ultra 订阅者）；免费和 Plus 没有；核对日 2026-11-19。不写 API 价格、不写基准分数、不写与 Carbon/Argon 的强弱对比）
+44. 《Introducing Gemini 4 Neon》Google 官方博客，2026-11-18 — https://blog.google/innovation-and-ai/models-and-research/gemini-models/int roducing-gemini-4-neon/ （Neon 定位：复杂编码、分析推理与生产级工作，兼顾深度与效率；Carbon 管最难、最长线的项目，Hydrogen 管日常快活，Neon 在中间；2026 年 11 月 18 日起推送：Gemini API（AI Studio 付费档）、Antigravity（付费 Pro/Ultra）、Gemini for business、Gemini App模型下拉菜单（Pro 与 Ultra 订阅者）；免费和 Plus 没有；核对日 2026-11-19。不写 API 价格、不写基准分数、不写与 Carbon/Argon 的强弱对比）
 
-33. 《Gemini app now available on lower-memory Android devices》Google官方博客，2026-11-18 — https://blog.google/innovation-and-ai/product s/gemini-app/gemini-lower-memory-devices/ （Gemini App 向符合条件的 Android (Go edition) 设备开放；可从 Google Play 下载，支持的机型长按电源键启动，部分合作厂商新机预装；本页未写内存数值；核对日 2026-11-19）
+45. 《Gemini app now available on lower-memory Android devices》Google官方博客，2026-11-18 — https://blog.google/innovation-and-ai/product s/gemini-app/gemini-lower-memory-devices/ （Gemini App 向符合条件的 Android (Go edition) 设备开放；可从 Google Play 下载，支持的机型长按电源键启动，部分合作厂商新机预装；本页未写内存数值；核对日 2026-11-19）
 
-34. 《Get started with Gemini Go》Gemini 帮助，现行版，核对日 2026-11-19
+46. 《Get started with Gemini Go》Gemini 帮助，现行版，核对日 2026-11-19
 
 — https://support.google.com/gemini/answer/17079170 （Gemini Go 为面向 Android Go 设备的精简版 Gemini，随 Google Search 应用提供、替代Assistant Go；适用：内存 2GB 以上的 Android Go 设备；正在逐步推送，不一定已有。本页说的是 Gemini Go，与第 52 条博客的 Gemini App 不是同一入口写法，内存门槛以本页为准）
 
-35. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-19 复核
+47. 《About Gemini models》Gemini 帮助，现行版，核对日 2026-11-19 复核
 
 — https://support.google.com/gemini/answer/18648722 （模型总览现只列 Hydrogen、Neon、Carbon 三款：Hydrogen 为高速度、够用的模型，兼顾性能与响应；Neon 为前沿级智能、深层分析与复杂工作流高性能；Carbon 为最强模型、面向高级编码与最难的长线问题；对话栏模型表：免费
 
 Auto，Plus 为 Auto、Hydrogen，Pro 为 Auto、Hydrogen、Neon，Ultra为 Auto、Hydrogen、Neon、Carbon；任务栏：免费与 Plus 为Hydrogen，Pro 为 Hydrogen、Neon，Ultra 为 Hydrogen、Neon、Carbon；Flash、Flash-Lite、Pro、Argon 不再列在对话栏里；与第 44、46条复核时的表不同）
 
-36. 《Gemini mobile app availability》Gemini 帮助，现行版，核对日 2026-11-19 复核—  https://support.google.com/gemini/answer/14579026 （设备要求：内存 2GB 以上、Android 9 以上；工作资料里用不了；本页“Android Go 不支持”的提示尚未随 2026-11-18 官宣更新，与第 52 条博客口径不一致，以博客官宣为准）
+48. 《Gemini mobile app availability》Gemini 帮助，现行版，核对日 2026-11-19 复核—  https://support.google.com/gemini/answer/14579026 （设备要求：内存 2GB 以上、Android 9 以上；工作资料里用不了；本页“Android Go 不支持”的提示尚未随 2026-11-18 官宣更新，与第 52 条博客口径不一致，以博客官宣为准）
 
-37. 《Secure a hacked or compromised Google Account》Google 账号帮助，
+49. 《Secure a hacked or compromised Google Account》Google 账号帮助，
 
 现行版，核对日 2026-11-19 — https://support.google.com/accounts/ans wer/6294825 （怀疑他人已登录你的账号，立即改密码；登不进去走官方账号恢复；近期安全活动里不是你的活动点「不是我」并按屏幕提示走；检查设备，不认识的点「不认识这台设备？」并按提示走；Gmail 里删掉没设过的标签、过滤器、转发规则；开两步验证）
 
